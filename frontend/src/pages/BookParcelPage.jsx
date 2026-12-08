@@ -9,7 +9,8 @@ export default function BookParcelPage() {
   const [weightKg, setWeightKg] = useState('');
   const [serviceType, setServiceType] = useState('standard');
   const [hubs, setHubs] = useState([]);
-  const [loadingHubs, setLoadingHubs] = useState(false);
+  const [loadingHubs, setLoadingHubs] = useState(true);
+  const [hubError, setHubError] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [message, setMessage] = useState(null);
 
@@ -18,17 +19,17 @@ export default function BookParcelPage() {
     async function loadHubs() {
       setLoadingHubs(true);
       try {
-        const response = await getHubs(token);
-        if (response !== null && active) setHubs(extractList(response, 'hubs'));
+        const response = await getHubs();
+        if (active) setHubs(extractList(response, 'hubs'));
       } catch (error) {
-        if (active) setMessage({ type: 'error', text: `Could not load hubs: ${error.message}` });
+        if (active) setHubError(`Could not load origin hubs: ${error.message}`);
       } finally {
         if (active) setLoadingHubs(false);
       }
     }
     loadHubs();
     return () => { active = false; };
-  }, [token]);
+  }, []);
 
   const weight = Number.parseFloat(weightKg);
   const baseCharge = 50 + 20 * weight;
@@ -42,7 +43,7 @@ export default function BookParcelPage() {
     setSubmitting(true);
     try {
       const response = await createParcel({
-        originHub,
+        originHubId: originHub,
         destinationCity,
         weightKg: Number(weightKg),
         serviceType,
@@ -50,7 +51,9 @@ export default function BookParcelPage() {
       const payload = response?.data ?? response;
       setMessage({
         type: 'success',
-        text: payload?.message || `Parcel booked${payload?.trackingId ? ` — tracking ID ${payload.trackingId}` : ''}.`,
+        text: payload?.trackingId
+          ? `Parcel booked successfully. Tracking ID: ${payload.trackingId}`
+          : payload?.message || 'Parcel booked successfully.',
       });
       setOriginHub('');
       setDestinationCity('');
@@ -79,17 +82,17 @@ export default function BookParcelPage() {
                 <select onChange={(event) => setOriginHub(event.target.value)} required value={originHub}>
                   <option value="">Select a hub</option>
                   {hubs.map((hub) => {
-                    const value = typeof hub === 'string' ? hub : (hub.name || hub.city || hub.id);
-                    return <option key={value} value={value}>{value}</option>;
+                    return (
+                      <option disabled={!hub.isOperational} key={hub._id} value={hub._id}>
+                        {hub.name} — {hub.city}{hub.isOperational ? '' : ' (not operational)'}
+                      </option>
+                    );
                   })}
                 </select>
               ) : (
-                <input
-                  onChange={(event) => setOriginHub(event.target.value)}
-                  placeholder={loadingHubs ? 'Loading hubs…' : 'Enter origin hub'}
-                  required
-                  value={originHub}
-                />
+                <select disabled required value="">
+                  <option value="">{loadingHubs ? 'Loading hubs…' : 'No hubs available'}</option>
+                </select>
               )}
             </label>
             <label>
@@ -108,8 +111,9 @@ export default function BookParcelPage() {
               </select>
             </label>
           </div>
+          {hubError && <p className="message message-error" role="alert">{hubError}</p>}
           <div className="estimate-box">
-            <span>Estimated charge</span>
+            <span>Estimated charge:</span>
             <strong>{estimatedCharge === null ? 'Enter a weight to calculate' : `₹${estimatedCharge}`}</strong>
           </div>
           {message && <p className={`message message-${message.type}`} role={message.type === 'error' ? 'alert' : 'status'}>{message.text}</p>}

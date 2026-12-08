@@ -34,8 +34,8 @@ export default function App() {
           <Route
             path="/agent"
             element={
-              <ProtectedRoute requiredRole="agent">
-                <Suspense fallback={<p className="notice">Loading agent panel…</p>}>
+              <ProtectedRoute requiredRole="agent" unauthorizedTo="/my-parcels">
+                <Suspense fallback={<p className="notice">Loading agent tools…</p>}>
                   <AgentPanel />
                 </Suspense>
               </ProtectedRoute>

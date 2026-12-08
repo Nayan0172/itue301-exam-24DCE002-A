@@ -64,6 +64,7 @@ input:focus, select:focus { border-color: #7190eb; box-shadow: 0 0 0 3px rgba(40
 .message-success { border: 1px solid #c9ead8; background: #f1fbf5; color: #237443; }
 .notice { padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--muted); text-align: center; }
 .count-chip { padding: 7px 12px; border: 1px solid #e1e6f0; border-radius: 20px; background: #fff; color: #69758b; font-size: 12px; white-space: nowrap; }
+.filter-control { display: flex; width: min(230px, 100%); flex-direction: column; gap: 7px; margin: -8px 0 20px; color: #59667d; font-size: 12px; }
 .parcel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .parcel-wrapper { position: relative; }
 .parcel-card { display: flex; min-height: 220px; flex-direction: column; gap: 20px; padding: 21px; border: 1px solid var(--line); border-radius: 15px; background: #fff; box-shadow: 0 8px 26px rgba(28, 47, 86, .035); }
