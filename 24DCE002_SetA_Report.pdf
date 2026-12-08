@@ -1,0 +1,258 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3052 >>
+stream
+BT /F2 22 Tf 0.1 0.19 0.36 rg 1 0 0 1 44 777 Tm (SwiftParcel Courier Booking & Tracking System) Tj ET
+BT /F1 9 Tf 0.38 0.44 0.54 rg 1 0 0 1 44 767 Tm (ITUE301 Advanced Web Development Frameworks | Practical Examination | Set A) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 764 m 551 764 l S
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 44 17 Tm (ITUE301 | SwiftParcel | Set A) Tj ET
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 533 17 Tm (1) Tj ET
+BT /F2 12 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 715 Tm (Roll number: 24DCE002) Tj ET
+BT /F2 12 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 693 Tm (Batch: A) Tj ET
+BT /F2 12 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 671 Tm (Database setup: Local MongoDB) Tj ET
+BT /F1 10 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 651 Tm (Repository: github.com/Nayan0172/itue301-exam-24DCE002-A) Tj ET
+0.94 0.97 1.0 rg 0.78 0.82 0.89 RG 0.8 w 44 497 507 125 re B
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 62 592 Tm (Project overview) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.32 rg 1 0 0 1 62 574 Tm (SwiftParcel is a React/Vite courier booking frontend connected to a Node.js/Express API) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.32 rg 1 0 0 1 62 559 Tm (and MongoDB through Mongoose. Customers can register, log in, book parcels, view shipment) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.32 rg 1 0 0 1 62 544 Tm (status, and cancel eligible bookings. Agents manage hub availability and advance parcel) Tj ET
+BT /F1 10 Tf 0.18 0.23 0.32 rg 1 0 0 1 62 529 Tm (status.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 453 Tm (Task completion summary) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 436 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 436 Tm (Task 1 - React component architecture, routing, authentication context, protected pages, parcel) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 424 Tm (forms/cards, status filters, and lazy AgentPanel.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 408 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 408 Tm (Task 2 - Express API, JWT authentication, role authorization, request logging, validation, and structured) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 396 Tm (error responses.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 380 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 380 Tm (Task 3 - Three Mongoose models, local MongoDB connection, idempotent hub seeds, parcel charge/tracking) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 368 Tm (rules, ownership, and status progression.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 352 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 352 Tm (Task 4 - 60-second hub cache with invalidation and non-blocking EventEmitter notification simulation.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 336 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 336 Tm (Task 5 - README, measured bundle/cache tables, verification notes, screenshot capture checklist, and this) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 324 Tm (report.) Tj ET
+BT /F1 8 Tf 0.42 0.47 0.56 rg 1 0 0 1 44 64 Tm (Implementation commit before report artifact: bf3bab50097b4902fa70b52347cd5978e16f9844) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3376 >>
+stream
+BT /F2 22 Tf 0.1 0.19 0.36 rg 1 0 0 1 44 777 Tm (Frontend and Backend Implementation) Tj ET
+BT /F1 9 Tf 0.38 0.44 0.54 rg 1 0 0 1 44 767 Tm (Tasks 1 and 2 | React application, API, and security) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 764 m 551 764 l S
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 44 17 Tm (ITUE301 | SwiftParcel | Set A) Tj ET
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 533 17 Tm (2) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 726 Tm (Task 1 - Frontend) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 709 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 709 Tm (React Router defines /, /book, /my-parcels, and agent-only /agent routes. AuthContext stores customer,) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 697 Tm (token, and role in session storage and clears expired sessions.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 681 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 681 Tm (ParcelCard displays shipment values, status-colour badges, express tag, and a booked-only cancel action.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 665 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 665 Tm (Booking inputs are controlled; the estimate is calculated during render. The server independently) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 653 Tm (calculates the saved charge.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 637 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 637 Tm (MyParcelsPage fetches once, filters in memory, and applies cancellation responses directly to state.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 621 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 621 Tm (AgentPanel is loaded by React.lazy and Suspense; unauthorized non-agent users return to /my-parcels.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 596 Tm (Task 2 - API and authentication) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 579 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 579 Tm (Public registration fixes the role to customer; bcryptjs hashes passwords and login issues one-hour JWTs.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 563 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 563 Tm (authGuard verifies Bearer tokens; authorize protects customer and agent endpoints. Password hashes are) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 551 Tm (never returned.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 535 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 535 Tm (Eight documented REST endpoints cover registration, login, hubs, booking, parcel listing, owner) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 523 Tm (cancellation, hub updates, and agent status updates.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 507 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 507 Tm (The API returns structured JSON errors. Validation, duplicate-key, cast, auth, role, and not-found cases) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 495 Tm (use appropriate HTTP status codes.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 470 Tm (Request middleware sequence) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 453 Tm (Global request logger -> JSON body parser -> API routers -> JSON 404 handler -> final error handler. The) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 440 Tm (logger captures the response finish event and records method, full path, status, and response time.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3381 >>
+stream
+BT /F2 22 Tf 0.1 0.19 0.36 rg 1 0 0 1 44 777 Tm (MongoDB, API Rules, and Test Evidence) Tj ET
+BT /F1 9 Tf 0.38 0.44 0.54 rg 1 0 0 1 44 767 Tm (Tasks 2 and 3 | Persistence, validation, and business logic) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 764 m 551 764 l S
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 44 17 Tm (ITUE301 | SwiftParcel | Set A) Tj ET
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 533 17 Tm (3) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 726 Tm (Task 3 - MongoDB and parcel rules) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 709 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 709 Tm (Customer, Hub, and Parcel use Mongoose timestamps. Parcel references its customer and origin hub and has) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 697 Tm (the { customerId: 1, createdAt: -1 } index.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 681 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 681 Tm (Seed script upserts three hubs; repeat execution leaves the same records. One seed hub is non-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 669 Tm (operational.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 653 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 653 Tm (Booking validates destination, numeric weight \(0.1-30 kg\), service, and an operational origin hub before) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 641 Tm (saving.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 625 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 625 Tm (The API ignores client charge values, rounds the standard/express formula, generates an SP tracking ID,) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 613 Tm (and returns 201.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 597 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 597 Tm (Cancellation is owner-only and allowed only from booked. Agent delivery updates allow exactly one forward) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 585 Tm (status step.) Tj ET
+BT /F2 9 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 569 Tm (-) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 57 569 Tm (GET /parcels/my filters by the authenticated customer, sorts newest first, and populates hub name/city.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 544 Tm (Database validation evidence) Tj ET
+0.94 0.98 0.95 rg 0.76 0.87 0.79 RG 0.8 w 44 462 507 74 re B
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 58 515 Tm (Executed integration test: duplicate customer registration returned HTTP 409; an invalid six-digit hub) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 58 503 Tm (pincode triggered a Mongoose ValidationError; invalid parcel weight and invalid ObjectId returned HTTP) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 58 491 Tm (400. Test data was created in a unique temporary database and that database was dropped after) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 58 479 Tm (completion.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 432 Tm (Test results) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 415 Tm (npm test: passed \(one integration scenario covering auth, authorization, hub cache/invalidation, booking,) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 402 Tm (charge calculation, parcel listing, owner cancellation, status transitions, validation, and 404\). Local) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 389 Tm (MongoDB connection and seed were verified; repeated seed count remained three.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3755 >>
+stream
+BT /F2 22 Tf 0.1 0.19 0.36 rg 1 0 0 1 44 777 Tm (Performance, Cache, and Scaling) Tj ET
+BT /F1 9 Tf 0.38 0.44 0.54 rg 1 0 0 1 44 767 Tm (Tasks 4 and 5 | Measurements from this workspace) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 764 m 551 764 l S
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 44 17 Tm (ITUE301 | SwiftParcel | Set A) Tj ET
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 533 17 Tm (4) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 726 Tm (Lazy-loading bundle comparison) Tj ET
+BT /F2 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 709 Tm (Build) Tj ET
+BT /F2 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 230 709 Tm (Main JS) Tj ET
+BT /F2 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 360 709 Tm (AgentPanel chunk) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 705 m 551 705 l S
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 692 Tm (Before lazy loading) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 230 692 Tm (196.31 kB \(64.33 gzip\)) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 360 692 Tm (No) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 682 m 551 682 l S
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 669 Tm (After lazy loading) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 230 669 Tm (197.35 kB \(64.81 gzip\)) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 360 669 Tm (0.35 kB \(0.23 gzip\)) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 639 Tm (The lazy build emits a separate AgentPanel chunk. In this small example, loader overhead increased the main bundle by) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 628 Tm (1.04 kB; the page chunk is deferred, not removed from total bytes.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 595 Tm (Hub cache timing) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 579 Tm (MISS 1) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 579 Tm (30.41 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 564 Tm (MISS 2) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 564 Tm (5.91 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 549 Tm (MISS 3) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 549 Tm (4.84 ms) Tj ET
+BT /F2 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 534 Tm (Average MISS) Tj ET
+BT /F2 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 534 Tm (13.72 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 519 Tm (HIT 1) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 519 Tm (2.87 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 504 Tm (HIT 2) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 504 Tm (2.59 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 489 Tm (HIT 3) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 489 Tm (2.45 ms) Tj ET
+BT /F2 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 48 474 Tm (Average HIT) Tj ET
+BT /F2 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 210 474 Tm (2.64 ms) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 454 Tm (Measured using three actual loopback Supertest MISS requests \(cache cleared before each\) and three HIT requests. The) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 443 Tm (local average HIT was faster than the MongoDB-backed MISS; measurements depend on machine and database load.) Tj ET
+BT /F2 12 Tf 0.16 0.31 0.58 rg 1 0 0 1 44 405 Tm (Event and scale notes) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 389 Tm ([NOTIFY] start -> POST /api/v1/parcels 201 logger entry -> [NOTIFY] done about two seconds later. The asynchronous) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 378 Tm (notification does not block the booking response.) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 351 Tm (Across three instances, process-local node-cache can diverge and EventEmitter work is not shared. Redis provides shared) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 340 Tm (cache state; RabbitMQ or Redis Streams provides shared background jobs. Shared services allow API instances to remain) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 329 Tm (stateless behind a load balancer.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3999 >>
+stream
+BT /F2 22 Tf 0.1 0.19 0.36 rg 1 0 0 1 44 777 Tm (Screenshot Evidence and Submission) Tj ET
+BT /F1 9 Tf 0.38 0.44 0.54 rg 1 0 0 1 44 767 Tm (Evidence status | Placeholders are intentional; no screenshots were captured) Tj ET
+0.82 0.86 0.91 RG 0.8 w 44 764 m 551 764 l S
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 44 17 Tm (ITUE301 | SwiftParcel | Set A) Tj ET
+BT /F1 8 Tf 0.47 0.52 0.61 rg 1 0 0 1 533 17 Tm (5) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 733 Tm (The following eight empty panels are placeholders, not screenshots. Capture genuine evidence after starting) Tj ET
+BT /F1 9 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 720 Tm (the application and using Postman/Thunder Client, browser DevTools, and MongoDB Compass.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 44 567 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 54 665 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 646.5 Tm (1. MyParcelsPage: cards, coloured badges, and status) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 636.5 Tm (filter. Sign in with a customer that has parcels.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 302.5 567 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 312.5 665 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 646.5 Tm (2. Booking response: Postman POST /api/v1/parcels with a) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 636.5 Tm (customer token; show 201 and tracking ID.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 44 425 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 54 523 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 504.5 Tm (3. Validation error: invalid weight or non-operational) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 494.5 Tm (hub; show HTTP 400.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 302.5 425 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 312.5 523 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 504.5 Tm (4. Build evidence: run npm run build; show AgentPanel-*.js) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 494.5 Tm (output.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 44 283 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 54 381 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 362.5 Tm (5. Lazy network: Slow 3G in DevTools; show chunk requested) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 352.5 Tm (only after /agent opens as an agent.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 302.5 283 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 312.5 381 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 362.5 Tm (6. Cache headers: GET /api/v1/hubs twice; show X-Cache) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 352.5 Tm (MISS then HIT.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 44 141 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 54 239 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 220.5 Tm (7. Notification logs: backend console showing POST 201) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 54 210.5 Tm (before [NOTIFY] done.) Tj ET
+0.97 0.97 0.97 rg 0.75 0.78 0.83 RG 0.8 w 302.5 141 246.5 116 re B
+BT /F2 8 Tf 0.65 0.27 0.2 rg 1 0 0 1 312.5 239 Tm (SCREENSHOT NOT CAPTURED) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 220.5 Tm (8. MongoDB Compass: saved document in swiftparcel.parcels;) Tj ET
+BT /F1 7.5 Tf 0.18 0.23 0.32 rg 1 0 0 1 312.5 210.5 Tm (hide private data.) Tj ET
+BT /F1 8 Tf 0.16 0.36 0.75 rg 1 0 0 1 44 92 Tm (Public repository: https://github.com/Nayan0172/itue301-exam-24DCE002-A) Tj ET
+BT /F1 8 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 74 Tm (Implementation commit SHA \(before this PDF artifact\): bf3bab50097b4902fa70b52347cd5978e16f9844) Tj ET
+BT /F1 7 Tf 0.18 0.23 0.32 rg 1 0 0 1 44 55 Tm (The commit containing the PDF is the next commit on main; the final repository HEAD SHA is available in GitHub commit history.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000140 00000 n 
+0000000278 00000 n 
+0000003381 00000 n 
+0000003519 00000 n 
+0000006946 00000 n 
+0000007084 00000 n 
+0000010516 00000 n 
+0000010655 00000 n 
+0000014462 00000 n 
+0000014602 00000 n 
+0000018653 00000 n 
+0000018724 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+18800
+%%EOF
